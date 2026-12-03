@@ -16,7 +16,7 @@
     "@vercel/speed-insights": "^1.2.0",
     "alpinejs": "^3.14.9",
     "astro": "^5.18.1",
-    "astro-icon": "^1.1.5",
+    "astro-icon": "^1.2.0",
     "preact": "^10.26.2",
     "prismjs": "^1.30.0",
     "tailwindcss": "^4.0.8"
